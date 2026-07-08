@@ -4,7 +4,7 @@
 * Click here then select `Copy link to post`.
 ![image](https://user-images.githubusercontent.com/50486871/143889889-1187c8b9-ad87-485f-9eaf-6f89df2d207c.png?s=50)
 
-Use it here https://ollie-boyd.github.io/Linkedin-post-timestamp-extractor/ . Commandline script coming soon.
+Use it here https://blissful-soul.github.io/LinkedIn-TimeStamp-Extractor/ . Commandline script coming soon.
 
 Following on from updating the TikTok timestamp extractor https://github.com/bellingcat/tiktok-timestamp , I wanted to see if there were any other timecodes that we can mine.
 I saw someone looking for a way to get a Linkedin post's timestamp, which doesn't seem to be available other than the '1 week ago' given on the frontend.
